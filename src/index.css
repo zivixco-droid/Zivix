@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* ── ZIVIX Brand Theme ────────────────────────────────────────── */
+@theme {
+  --color-primary-black: #0A0A0A;
+  --color-pure-white: #FFFFFF;
+  --color-electric-blue: #2563EB;
+  --color-dark-gray: #374151;
+  --color-mid-gray: #6B7280;
+  --color-light-gray: #F3F4F6;
+  --color-border-gray: #E5E7EB;
+}
+
+/* ── Base Styles ──────────────────────────────────────────────── */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
