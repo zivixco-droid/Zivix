@@ -1,0 +1,9 @@
+/* ZIVIX App Styles
+   Tailwind utility classes handle most styling.
+   Add component-specific overrides here if needed.
+*/
+
+::selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
